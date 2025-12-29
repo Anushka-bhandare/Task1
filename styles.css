@@ -1,0 +1,25 @@
+h1{
+    text-align: center;
+    margin: 20px;
+    color: darkorchid;
+}
+
+input{
+    margin-left: 40%;
+    margin-top: 15%;
+    padding: 5px;
+}
+button{
+    padding: 5px;
+    color: white;
+    background-color: red;
+    border-radius: 5px;
+    margin: 10px;
+}
+
+
+ol {
+width: fit-content;
+margin: auto;
+padding: 4px;
+}
